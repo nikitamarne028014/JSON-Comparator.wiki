@@ -1,0 +1,1 @@
+Json-Comparator is a java code to compare 2 json schema's that are of same type but different structures. i.e 1 is flat Json and other is nested json. The purpose of this comparator is to check if both the schema's are similar or not and to list down the differences between them very easily. 
